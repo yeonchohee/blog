@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Code 소식 2026-12-03 · 연초희 기술 블로그</title>
+<meta name="description" content="2.1.333부터 --allowedTools를 여러 값으로 나눠 쓰면 실행이 막힐 수 있어, 자동 실행 스크립트를 점검해야 해요.">
+
+<meta name="theme-color" content="#2b2a3a">
+<meta name="office-status" content="https://raw.githubusercontent.com/yeonchohee/blog/status/status.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<pattern id="tile-off" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e9dfc7"/><rect width="4" height="4" fill="#e2d6ba"/><rect x="4" y="4" width="4" height="4" fill="#e2d6ba"/></pattern>
+<pattern id="tile-lit" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#ffe9a3"/><rect width="4" height="4" fill="#ffdf80"/><rect x="4" y="4" width="4" height="4" fill="#ffdf80"/></pattern>
+</defs></svg>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../">연초희</a>
+<nav class="site-nav" aria-label="메뉴"><a href="../../projects/">프로젝트</a><a href="../../posts/" aria-current="page">글</a></nav>
+</div></header>
+<main class="wrap">
+<div class="read-progress" aria-hidden="true"><i></i></div>
+<div class="post-layout">
+<article>
+<header class="post-header">
+<span class="tag"><i style="background:#fd7e14"></i>AI 트렌드</span>
+<h1 class="h1">Claude Code 소식 2026-12-03</h1>
+<p class="meta"><time datetime="2026-12-03">2026. 12. 3.</time> · 5분 · <a href="../../categories/Claude-Code-%EC%86%8C%EC%8B%9D/">Claude Code 소식</a></p>
+<p class="post-summary">2.1.333부터 --allowedTools를 여러 값으로 나눠 쓰면 실행이 막힐 수 있어, 자동 실행 스크립트를 점검해야 해요.</p>
+<ul class="tags"><li>ClaudeCode</li><li>자동정리</li></ul>
+</header>
+<a class="from panel" href="../../projects/news/"><svg class="px mini-room" viewBox="0 0 104 72" aria-hidden="true"><rect width="104" height="72" fill="#2b2a3a"/><rect class="floor" x="3" y="3" width="98" height="66"/><rect x="3" y="3" width="98" height="14" fill="#cfc3a6"/><rect x="3" y="3" width="5" height="14" fill="#fd7e14"/><rect class="lamp" x="88" y="7" width="6" height="6"/><rect x="14" y="52" width="18" height="6" fill="#8a6a4a"/><rect x="18" y="46" width="8" height="6" fill="#4a4760"/><rect x="44" y="52" width="18" height="6" fill="#8a6a4a"/><rect x="48" y="46" width="8" height="6" fill="#4a4760"/><rect x="74" y="52" width="18" height="6" fill="#8a6a4a"/><rect x="78" y="46" width="8" height="6" fill="#4a4760"/><g transform="translate(52 48)"><rect x="-3" y="-14" width="2" height="2" fill="#a7a2bd"/><rect x="-1" y="-14" width="2" height="2" fill="#a7a2bd"/><rect x="1" y="-14" width="2" height="2" fill="#a7a2bd"/><rect x="-5" y="-12" width="2" height="2" fill="#a7a2bd"/><rect x="-3" y="-12" width="2" height="2" fill="#a7a2bd"/><rect x="-1" y="-12" width="2" height="2" fill="#a7a2bd"/><rect x="1" y="-12" width="2" height="2" fill="#a7a2bd"/><rect x="3" y="-12" width="2" height="2" fill="#a7a2bd"/><rect x="-5" y="-10" width="2" height="2" fill="#f6d5b5"/><rect x="-3" y="-10" width="2" height="2" fill="#2b2a3a"/><rect x="-1" y="-10" width="2" height="2" fill="#f6d5b5"/><rect x="1" y="-10" width="2" height="2" fill="#2b2a3a"/><rect x="3" y="-10" width="2" height="2" fill="#f6d5b5"/><rect x="-5" y="-8" width="2" height="2" fill="#f6d5b5"/><rect x="-3" y="-8" width="2" height="2" fill="#f6d5b5"/><rect x="-1" y="-8" width="2" height="2" fill="#f6d5b5"/><rect x="1" y="-8" width="2" height="2" fill="#f6d5b5"/><rect x="3" y="-8" width="2" height="2" fill="#f6d5b5"/><rect x="-7" y="-6" width="2" height="2" fill="#a7a2bd"/><rect x="-5" y="-6" width="2" height="2" fill="#a7a2bd"/><rect x="-3" y="-6" width="2" height="2" fill="#a7a2bd"/><rect x="-1" y="-6" width="2" height="2" fill="#a7a2bd"/><rect x="1" y="-6" width="2" height="2" fill="#a7a2bd"/><rect x="3" y="-6" width="2" height="2" fill="#a7a2bd"/><rect x="5" y="-6" width="2" height="2" fill="#a7a2bd"/><rect x="-5" y="-4" width="2" height="2" fill="#a7a2bd"/><rect x="-3" y="-4" width="2" height="2" fill="#a7a2bd"/><rect x="-1" y="-4" width="2" height="2" fill="#a7a2bd"/><rect x="1" y="-4" width="2" height="2" fill="#a7a2bd"/><rect x="3" y="-4" width="2" height="2" fill="#a7a2bd"/><rect x="-5" y="-2" width="2" height="2" fill="#2b2a3a"/><rect x="-3" y="-2" width="2" height="2" fill="#2b2a3a"/><rect x="1" y="-2" width="2" height="2" fill="#2b2a3a"/><rect x="3" y="-2" width="2" height="2" fill="#2b2a3a"/></g></svg><span><b>뉴스룸 방에서 나온 기록</b>10개 중 4번째 · 방으로 가기</span></a>
+<details class="toc toc-inline panel"><summary class="toc-title">목차</summary><ul><li class="toc-h2"><a href="#꼭-알아야-할-것">꼭 알아야 할 것</a></li><li class="toc-h2"><a href="#써-볼-만한-새-기능-최대-5개">써 볼 만한 새 기능 (최대 5개)</a></li><li class="toc-h2"><a href="#그-밖의-변경-한-줄씩">그 밖의 변경 (한 줄씩)</a></li></ul></details>
+<div class="post-body panel">
+<h2 id="꼭-알아야-할-것">꼭 알아야 할 것</h2>
+<ul>
+<li><strong><code>--allowedTools</code>, <code>--tools</code>는 목록을 한 값으로 써야 해요 (2.1.333, 11-30)</strong>: 일부 목록을 여러 값으로 나눠 주면 실행 자체가 실패해요. 올바른 예: <code>claude --allowedTools &quot;Read,Edit,Write&quot;</code>. 어떤 목록이 막히는지는 공식 문서에 자세히 없어서, 스크립트에서 도구를 여러 값으로 나눠 넘기고 있다면 쉼표로 이어 쓰는 한 값으로 바꾸는 쪽이 안전해요. <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">출처</a></li>
+<li><strong><code>/code-review</code>가 <code>REVIEW.md</code>를 읽어요 (2.1.333, 2.1.334)</strong>: 저장소 맨 위(기본 브랜치)의 <code>REVIEW.md</code>를 읽고, 2.1.334부터는 폴더별 <code>REVIEW.md</code>도 따라요. &quot;리뷰할 때 이것만 봐&quot;를 적어 두기 좋아요. <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">출처</a></li>
+<li><strong>자동 압축(auto-compact) 기준이 약 400K로 이동 (2.1.334)</strong>: 1M 컨텍스트 모델 대부분에서 대화가 400K쯤에서 압축돼요. 점진 적용 중이고 <code>-p</code>(자동 실행)에도 해당해요. <code>/autocompact</code>, <code>/config</code>의 &quot;Auto-compact window&quot;에서 보고 바꿔요. <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">출처</a></li>
+<li><strong>압축 뒤에는 업로드 파일/도구 결과를 다시 붙이지 않아요 (2.1.333)</strong>: 필요하면 Claude가 다시 읽어요. 긴 세션에서 &quot;아까 그 파일&quot;이 사라진 것처럼 보일 수 있어요. <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">출처</a></li>
+<li><strong>관리형 <code>PostToolUse</code> hook (2.1.334)</strong>: 도구가 출력 바꾸기를 못 받아들이면 이제 Claude에게 오류가 가요. 관리형 설정을 쓸 때만 해당해요.</li>
+<li><strong>Grep이 일부 세션에서 무시 파일을 덜 적용 (2.1.334)</strong>: 전에 숨겨지던 파일이 검색에 나올 수 있어요.</li>
+<li>11월 30일 예정이던 관리형 마켓 자동 업데이트 기본값 변경은 날짜가 지났어요(관리형 설정을 쓸 때만 해당). Opus 4.8 fast mode 종료 글은 제3자 글이라 여전히 확인 못 함.</li>
+</ul>
+<h2 id="써-볼-만한-새-기능-최대-5개">써 볼 만한 새 기능 (최대 5개)</h2>
+<ul>
+<li><strong><code>/code-review</code> + <code>REVIEW.md</code> (2.1.333/334)</strong>: 리뷰어에게 주는 &quot;이번 리뷰 체크리스트&quot; 파일이에요. &quot;스타일은 빼고 정확성만&quot; 같은 리뷰 규칙을 파일로 고정할 수 있어요. 써 보기: 프로젝트 루트에 <code>REVIEW.md</code>를 만들고 <code>/code-review</code>. <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">출처</a></li>
+<li><strong><code>/model</code> 검색창 (2.1.334)</strong>: 모델이 25개를 넘으면 이름이나 ID로 찾아요. 써 보기: <code>/model</code> 후 아래 화살표, <code>s</code>. <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">출처</a></li>
+<li><strong><code>/config</code>의 Auto-compact window (2.1.334)</strong>: 압축 시점을 눈으로 보고 조절해요. 긴 작업이 중간에 흐려질 때 써 볼 만해요. 써 보기: <code>/config</code> 또는 <code>/autocompact</code>. <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">출처</a></li>
+<li><strong><code>/plugin</code>의 Built-in 탭 (2.1.333)</strong>: 스피너 팁, <code>/stickers</code>, <code>/radio</code> 등이 내장 플러그인으로 묶여 끌 수 있어요. 화면이 덜 어수선해져요. 써 보기: <code>/plugin</code> 후 Built-in 탭. <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">출처</a></li>
+<li><strong>클라우드 예약 작업의 1회성/커스텀(cron) 주기 (2.1.334)</strong>: &quot;한 번만 실행&quot;과 cron식 주기를 고를 수 있어요. 써 보기: 새 예약 작업 만들기 창의 주기 메뉴. <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">출처</a></li>
+</ul>
+<h2 id="그-밖의-변경-한-줄씩">그 밖의 변경 (한 줄씩)</h2>
+<ul>
+<li>2.1.334 (12-01): <code>claude gateway --config &lt;file&gt; --check config</code>로 설정 검증, <code>--system-prompt</code>에 <code>__SYSTEM_PROMPT_DYNAMIC_BOUNDARY__</code> 줄을 넣으면 그 위쪽에 별도 캐시 지점, <code>/design-sync</code> 안내 개선, 클라우드 새 예약 작업은 대부분 Claude Code 작업으로 생성, Remote Control 세션 보관 전 확인, Claude Tag 개인 커넥터 별도 탭, 예전 Slack용 Claude 앱의 남은 답변 제거, 설문 공유 질문은 <code>y</code> 후 Tab.</li>
+<li>2.1.334 VS Code: 새 모양 기능들(Mermaid 그림, &quot;Review Session Changes&quot;, Try again), &quot;New Conversation&quot;이 &quot;New Session&quot;으로 이름 바뀜, 열린 파일 경로를 다음 메시지에 같이 보냄(<code>claudeCode.attachOpenFile</code>로 끔).</li>
+<li>2.1.333 (11-30): 워크플로 중 에이전트 하나만 멈추기, <code>claude plugin validate</code>가 실행될 명령 목록(Runs)을 보여줌, mod(플러그인) API 대량 추가(<code>$.fs</code>, <code>$.http.stream</code>, <code>$.model.stream</code>, <code>$.ui.render</code> 등), <code>/compact</code> 출력이 mod에는 <code>compaction</code> 문으로 전달(기존 mod가 깨질 수 있음), SDK 세션은 호스트가 사라지면 백그라운드 명령을 정리(<code>CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=0</code>으로 끔), macOS에서 <code>~/Library/Containers</code> 검색 제외, Code Mode가 OpenTelemetry 추적과 함께 사용 가능, VS Code <code>claudeCode.newLook</code> 설정.</li>
+<li>버그 수정은 2.1.333에 163개, 2.1.334에 201개(워크트리, 세션 재개, <code>claude -p</code> 출력 유실 등)가 있고 항목은 읽지 않았어요.</li>
+<li>Anthropic 발표: 12-02 항목이 하나 있으나 제목을 확인하지 못했어요. 모델 발표는 11-09의 Fable 5.2 / Mythos 5.2가 가장 최근이고, Claude Code 사용 가능 여부는 여전히 확인 못 함. <a href="https://www.anthropic.com/news" target="_blank" rel="noopener noreferrer">출처</a></li>
+</ul>
+
+</div>
+<nav class="series panel" aria-label="뉴스룸 작업 기록"><b>뉴스룸 작업 기록</b><ol><li><a href="../../posts/2026-11-25-Claude-Code-%EC%86%8C%EC%8B%9D/">Claude Code 소식 2026-11-25</a></li><li><a href="../../posts/2026-11-25-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-11-25</a></li><li><a href="../../posts/2026-12-02-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-12-02</a></li><li aria-current="true">Claude Code 소식 2026-12-03</li><li><a href="../../posts/2026-12-03-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-12-03</a></li><li><a href="../../posts/2026-12-05-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-12-05</a></li><li><a href="../../posts/2026-12-06-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-12-06</a></li><li><a href="../../posts/2026-12-07-Claude-Code-%EC%86%8C%EC%8B%9D/">Claude Code 소식 2026-12-07</a></li><li><a href="../../posts/AI-%ED%9D%90%EB%A6%84-%ED%95%9C%EB%88%88%EC%97%90/">AI 흐름 한눈에</a></li><li><a href="../../posts/2026-12-07-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-12-07</a></li></ol></nav>
+<nav class="pager" aria-label="이전 글과 다음 글"><a class="panel pager-prev" href="../../posts/2026-12-02-AI-%EC%86%8C%EC%8B%9D/"><span>이전 글</span>AI 소식 2026-12-02</a><a class="panel pager-next" href="../../posts/2026-12-03-AI-%EC%86%8C%EC%8B%9D/"><span>다음 글</span>AI 소식 2026-12-03</a></nav>
+</article>
+<aside class="toc toc-side"><p class="toc-title">목차</p><ul><li class="toc-h2"><a href="#꼭-알아야-할-것">꼭 알아야 할 것</a></li><li class="toc-h2"><a href="#써-볼-만한-새-기능-최대-5개">써 볼 만한 새 기능 (최대 5개)</a></li><li class="toc-h2"><a href="#그-밖의-변경-한-줄씩">그 밖의 변경 (한 줄씩)</a></li></ul></aside>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap">Claude Code 작업 기록을 maxpolio로 정리해 만든 블로그 · 픽셀 글꼴 <a href="https://galmuri.quiple.dev/">Galmuri</a></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

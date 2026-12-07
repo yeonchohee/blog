@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 소식 2026-12-03 · 연초희 기술 블로그</title>
+<meta name="description" content="에이전트를 가두는 샌드박스(OpenShell)와 ChatGPT-Codex 합산 사용량 등 개발자가 챙길 소식이 나왔다. 12-03 당일 새 소식은 아직 잡히지 않았다.">
+
+<meta name="theme-color" content="#2b2a3a">
+<meta name="office-status" content="https://raw.githubusercontent.com/yeonchohee/blog/status/status.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<pattern id="tile-off" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e9dfc7"/><rect width="4" height="4" fill="#e2d6ba"/><rect x="4" y="4" width="4" height="4" fill="#e2d6ba"/></pattern>
+<pattern id="tile-lit" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#ffe9a3"/><rect width="4" height="4" fill="#ffdf80"/><rect x="4" y="4" width="4" height="4" fill="#ffdf80"/></pattern>
+</defs></svg>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../">연초희</a>
+<nav class="site-nav" aria-label="메뉴"><a href="../../projects/">프로젝트</a><a href="../../posts/" aria-current="page">글</a></nav>
+</div></header>
+<main class="wrap">
+<div class="read-progress" aria-hidden="true"><i></i></div>
+<div class="post-layout">
+<article>
+<header class="post-header">
+<span class="tag"><i style="background:#fd7e14"></i>AI 트렌드</span>
+<h1 class="h1">AI 소식 2026-12-03</h1>
+<p class="meta"><time datetime="2026-12-03">2026. 12. 3.</time> · 8분 · <a href="../../categories/AI-%EC%86%8C%EC%8B%9D/">AI 소식</a></p>
+<p class="post-summary">에이전트를 가두는 샌드박스(OpenShell)와 ChatGPT-Codex 합산 사용량 등 개발자가 챙길 소식이 나왔다. 12-03 당일 새 소식은 아직 잡히지 않았다.</p>
+<ul class="tags"><li>AI소식</li><li>자동정리</li></ul>
+</header>
+<a class="from panel" href="../../projects/news/"><svg class="px mini-room" viewBox="0 0 104 72" aria-hidden="true"><rect width="104" height="72" fill="#2b2a3a"/><rect class="floor" x="3" y="3" width="98" height="66"/><rect x="3" y="3" width="98" height="14" fill="#cfc3a6"/><rect x="3" y="3" width="5" height="14" fill="#fd7e14"/><rect class="lamp" x="88" y="7" width="6" height="6"/><rect x="14" y="52" width="18" height="6" fill="#8a6a4a"/><rect x="18" y="46" width="8" height="6" fill="#4a4760"/><rect x="44" y="52" width="18" height="6" fill="#8a6a4a"/><rect x="48" y="46" width="8" height="6" fill="#4a4760"/><rect x="74" y="52" width="18" height="6" fill="#8a6a4a"/><rect x="78" y="46" width="8" height="6" fill="#4a4760"/><g transform="translate(52 48)"><rect x="-3" y="-14" width="2" height="2" fill="#a7a2bd"/><rect x="-1" y="-14" width="2" height="2" fill="#a7a2bd"/><rect x="1" y="-14" width="2" height="2" fill="#a7a2bd"/><rect x="-5" y="-12" width="2" height="2" fill="#a7a2bd"/><rect x="-3" y="-12" width="2" height="2" fill="#a7a2bd"/><rect x="-1" y="-12" width="2" height="2" fill="#a7a2bd"/><rect x="1" y="-12" width="2" height="2" fill="#a7a2bd"/><rect x="3" y="-12" width="2" height="2" fill="#a7a2bd"/><rect x="-5" y="-10" width="2" height="2" fill="#f6d5b5"/><rect x="-3" y="-10" width="2" height="2" fill="#2b2a3a"/><rect x="-1" y="-10" width="2" height="2" fill="#f6d5b5"/><rect x="1" y="-10" width="2" height="2" fill="#2b2a3a"/><rect x="3" y="-10" width="2" height="2" fill="#f6d5b5"/><rect x="-5" y="-8" width="2" height="2" fill="#f6d5b5"/><rect x="-3" y="-8" width="2" height="2" fill="#f6d5b5"/><rect x="-1" y="-8" width="2" height="2" fill="#f6d5b5"/><rect x="1" y="-8" width="2" height="2" fill="#f6d5b5"/><rect x="3" y="-8" width="2" height="2" fill="#f6d5b5"/><rect x="-7" y="-6" width="2" height="2" fill="#a7a2bd"/><rect x="-5" y="-6" width="2" height="2" fill="#a7a2bd"/><rect x="-3" y="-6" width="2" height="2" fill="#a7a2bd"/><rect x="-1" y="-6" width="2" height="2" fill="#a7a2bd"/><rect x="1" y="-6" width="2" height="2" fill="#a7a2bd"/><rect x="3" y="-6" width="2" height="2" fill="#a7a2bd"/><rect x="5" y="-6" width="2" height="2" fill="#a7a2bd"/><rect x="-5" y="-4" width="2" height="2" fill="#a7a2bd"/><rect x="-3" y="-4" width="2" height="2" fill="#a7a2bd"/><rect x="-1" y="-4" width="2" height="2" fill="#a7a2bd"/><rect x="1" y="-4" width="2" height="2" fill="#a7a2bd"/><rect x="3" y="-4" width="2" height="2" fill="#a7a2bd"/><rect x="-5" y="-2" width="2" height="2" fill="#2b2a3a"/><rect x="-3" y="-2" width="2" height="2" fill="#2b2a3a"/><rect x="1" y="-2" width="2" height="2" fill="#2b2a3a"/><rect x="3" y="-2" width="2" height="2" fill="#2b2a3a"/></g></svg><span><b>뉴스룸 방에서 나온 기록</b>10개 중 5번째 · 방으로 가기</span></a>
+<details class="toc toc-inline panel"><summary class="toc-title">목차</summary><ul><li class="toc-h2"><a href="#오늘의-한-줄">오늘의 한 줄</a></li><li class="toc-h2"><a href="#주요-소식">주요 소식</a></li><li class="toc-h3"><a href="#1.-nvidia-에이전트를-가둬서-돌리는-openshell-공개">1. Nvidia, 에이전트를 가둬서 돌리는 OpenShell 공개</a></li><li class="toc-h3"><a href="#2.-chatgpt와-codex가-12월부터-사용량-한-통을-같이-씀">2. ChatGPT와 Codex가 12월부터 사용량 한 통을 같이 씀</a></li><li class="toc-h3"><a href="#3.-anthropic-비공개-claude가-찾은-양자-알고리즘-연구-공개-현재-암호는-안전하다는-평가">3. Anthropic, 비공개 Claude가 찾은 양자 알고리즘 연구 공개 (현재 암호는 안전하다는 평가)</a></li><li class="toc-h3"><a href="#4.-openai-행렬곱의-효율-한계는-정확히-2.25라는-증명을-주장">4. OpenAI, &quot;행렬곱의 효율 한계는 정확히 2.25&quot;라는 증명을 주장</a></li><li class="toc-h2"><a href="#짧은-소식">짧은 소식</a></li><li class="toc-h2"><a href="#오늘-나온-용어">오늘 나온 용어</a></li><li class="toc-h2"><a href="#오늘의-퀴즈">오늘의 퀴즈</a></li></ul></details>
+<div class="post-body panel">
+<h2 id="오늘의-한-줄">오늘의 한 줄</h2>
+<p>AI 에이전트가 늘면서 &quot;에이전트를 어떻게 안전하게 가둘까&quot;(Nvidia OpenShell)와 &quot;구독 사용량을 어떻게 나눌까&quot;(ChatGPT와 Codex 합산)가 개발자의 실무 이야기로 올라왔다.</p>
+<h2 id="주요-소식">주요 소식</h2>
+<h3 id="1.-nvidia-에이전트를-가둬서-돌리는-openshell-공개">1. Nvidia, 에이전트를 가둬서 돌리는 OpenShell 공개</h3>
+<ul>
+<li><strong>무슨 일</strong>: Nvidia가 GTC 워싱턴에서 OpenShell을 소개했다. AI 에이전트를 샌드박스(울타리 친 실험실) 안에서 돌리고, 사용자가 정한 보안 규칙으로 접근 범위를 제한하는 오픈 런타임이다. 예를 들어 코딩 에이전트가 저장소 하나는 승인 없이 고치게 하되 나머지 시스템은 막을 수 있다. Perplexity Portable Computer(Windows 앱 베타)와 ServiceNow Arc가 쓴다.</li>
+<li><strong>왜 중요해</strong>: 에이전트가 알아서 파일을 건드리고 명령을 실행하는 시대에, &quot;얼마나 믿고 맡기나&quot;를 기술로 풀려는 시도다. 매번 사람이 승인하는 방식과 &quot;전부 허용&quot; 사이의 중간 길이다.</li>
+<li><strong>나한테는</strong>: 내가 만드는 앱에 에이전트 기능을 넣는다면 접근 범위를 규칙으로 좁히는 설계를 참고할 만하다. 지금 바로 쓸 것은 아니고, 세부 사용법은 확인 못 함.</li>
+<li><a href="https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/" target="_blank" rel="noopener noreferrer">출처: Nvidia 블로그</a> 2026-12-01</li>
+</ul>
+<h3 id="2.-chatgpt와-codex가-12월부터-사용량-한-통을-같이-씀">2. ChatGPT와 Codex가 12월부터 사용량 한 통을 같이 씀</h3>
+<ul>
+<li><strong>무슨 일</strong>: OpenAI가 Plus, Pro, Business 구독에서 ChatGPT와 Codex(코딩 에이전트)의 사용량을 하나로 합친다고 안내했다. 토큰(AI가 읽고 쓰는 글자 조각) 기준이고 가벼운 Instant 대화는 빠진다. 총량과 초기화 주기는 공개되지 않았다. Free, Go, Enterprise, Edu는 발표가 없다.</li>
+<li><strong>왜 중요해</strong>: 코딩에 Codex를 많이 쓰면 일반 대화에 쓸 몫이 줄 수 있다. 구독자들이 한도가 줄까 걱정하는 이유다.</li>
+<li><strong>나한테는</strong>: Codex를 쓴다면 12월 중 사용량이 빨리 닳는지 확인해 둘 것. 정확한 적용일은 확인 못 함.</li>
+<li><a href="https://www.techrepublic.com/article/news-chatgpt-codex-shared-usage-limits/" target="_blank" rel="noopener noreferrer">출처: TechRepublic</a> 2026-11-02 (OpenAI 도움말을 인용한 2차 출처, 도움말 원문은 열어 보지 못함)</li>
+</ul>
+<h3 id="3.-anthropic-비공개-claude가-찾은-양자-알고리즘-연구-공개-현재-암호는-안전하다는-평가">3. Anthropic, 비공개 Claude가 찾은 양자 알고리즘 연구 공개 (현재 암호는 안전하다는 평가)</h3>
+<ul>
+<li><strong>무슨 일</strong>: Anthropic이 아직 출시 전인 Claude 모델이 도운 연구를 냈다. 양자컴퓨터로 &quot;격자 문제&quot;(요즘 쓰는 양자 대비 암호의 바탕이 되는 수학 문제)를 생각보다 효율적으로 풀 수 있다는 이론적 알고리즘이다. 외부 검토 그룹(CIRG)은 현재 표준(ML-KEM, ML-DSA)을 깨려면 지금보다 훨씬 큰 양자컴퓨터가 필요해 당장은 안전하다고 초기 평가했다.</li>
+<li><strong>왜 중요해</strong>: AI가 암호 수학에서 사람이 놓친 약점 후보를 찾는 단계에 왔다는 신호다. 다만 이번 결과는 이론이고 검토도 초기다.</li>
+<li><strong>나한테는</strong>: 당장 할 일은 없다. 앱에서 암호 방식을 나중에 쉽게 바꿀 수 있게 설계해 두는 것(crypto-agility)이 장기적으로 좋다.</li>
+<li><a href="https://www.theneuron.ai/news/claude-quantum-safe-encryption-breakthrough/" target="_blank" rel="noopener noreferrer">출처: The Neuron</a> 2026-12-01 (Anthropic 원문과 CIRG 성명은 열어 보지 못해 <strong>확인 못 함</strong>)</li>
+</ul>
+<h3 id="4.-openai-행렬곱의-효율-한계는-정확히-2.25라는-증명을-주장">4. OpenAI, &quot;행렬곱의 효율 한계는 정확히 2.25&quot;라는 증명을 주장</h3>
+<ul>
+<li><strong>무슨 일</strong>: 행렬곱(AI 계산의 핵심인 표 곱셈)이 얼마나 빨라질 수 있는지의 이론적 한계를 OpenAI가 2.25로 못 박았다고 주장했다. 이전엔 2.371 이하라는 것만 알려져 있었다. 수학자들은 놀라워하지만 아직 완전한 검증 전이다.</li>
+<li><strong>왜 중요해</strong>: 맞다면 수십 년 된 이론 문제의 정리다. 하지만 실제 더 빠른 프로그램이 나오는 건 아니다(현실 크기에서는 쓸 수 없는 알고리즘).</li>
+<li><strong>나한테는</strong>: 당장은 관계없음.</li>
+<li><a href="https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/" target="_blank" rel="noopener noreferrer">출처: Scientific American</a> 2026-12-01 (OpenAI 게시는 11-24로 알려짐, 원문 미확인)</li>
+</ul>
+<h2 id="짧은-소식">짧은 소식</h2>
+<ul>
+<li>Nvidia와 SpaceX가 우주 데이터센터용 시스템 Kyber Galaxy(Rubin GPU 72개 + Vera CPU 36개)를 발표, 첫 발사는 2027년 계획. <a href="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex" target="_blank" rel="noopener noreferrer">Nvidia</a> 12-01</li>
+<li>Nvidia DGX Spark를 최대 8대까지 묶어 큰 모델을 로컬에서 돌릴 수 있게 됨. Nemotron 3.5 Decision(8B, 요청 분류와 도구 선택용)은 12월 중, Nemotron 4 Super는 2027 초 예정. <a href="https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/" target="_blank" rel="noopener noreferrer">Nvidia</a> 12-01</li>
+<li>Apple이 OpenAI를 상대로 한 소송에서 영업비밀 481건을 가져갔다고 주장(재판에서 확인된 바 없음). <a href="https://www.businessinsider.com/apple-says-openai-stole-481-trade-secrets-in-recruiting-war-2026-12" target="_blank" rel="noopener noreferrer">Business Insider</a> 12-02</li>
+<li>일본 MUFG가 AWS를 주요 AI 공급사로 선택. <a href="https://press.aboutamazon.com/aws/2026/12/mufg-works-with-aws-to-drive-transformation-toward-an-ai-native-financial-group-where-all-employees-use-ai-to-accelerate-generative-ai-adoption" target="_blank" rel="noopener noreferrer">Amazon</a> 12-02</li>
+<li>Nvidia와 클라우드 4곳이 2030년까지 이스라엘에 GPU 20만 개 이상 배치 계획. <a href="https://thenextweb.com/news/nvidia-israel-200000-gpus-2030-neoclouds" target="_blank" rel="noopener noreferrer">TNW</a> 12-02</li>
+<li>Meta와 Mercedes가 스마트 안경-차량 오디오 연동을 계획(출시 전). <a href="https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration" target="_blank" rel="noopener noreferrer">The Verge</a> 12-02</li>
+</ul>
+<h2 id="오늘-나온-용어">오늘 나온 용어</h2>
+<ul>
+<li><strong>샌드박스</strong>: 프로그램이 정해진 울타리 안에서만 움직이게 가두는 실행 환경. 에이전트가 실수해도 피해가 울타리 안에 머문다.</li>
+<li><strong>crypto-agility(암호 민첩성)</strong>: 암호 방식이 뚫리거나 낡았을 때 서비스를 크게 고치지 않고 다른 방식으로 바꿀 수 있는 능력.</li>
+<li><strong>토큰</strong>: AI가 글을 읽고 쓸 때 쓰는 글자 조각. 사용량과 요금을 재는 단위로 쓰인다.</li>
+</ul>
+<h2 id="오늘의-퀴즈">오늘의 퀴즈</h2>
+<p><strong>Q1.</strong> Nvidia OpenShell이 하려는 일로 가장 알맞은 것은?</p>
+<ul>
+<li>① 에이전트 모델을 더 작게 압축해 휴대폰에서 돌리는 것</li>
+<li>② 에이전트를 규칙으로 정한 울타리 안에서만 움직이게 해 접근 범위를 제한하는 것</li>
+<li>③ 여러 회사 모델 중 가장 싼 모델을 자동으로 고르는 것</li>
+<li>④ 에이전트가 쓴 코드를 사람 대신 모두 리뷰하는 것</li>
+</ul>
+<p><strong>Q2.</strong> Anthropic이 공개한 양자 알고리즘 연구에 대한 설명으로 맞는 것은?</p>
+<ul>
+<li>① 현재 쓰는 양자 대비 암호 표준이 이미 깨졌다</li>
+<li>② 이론적 알고리즘이며, 검토 그룹은 현재 표준을 깨려면 지금보다 훨씬 큰 양자컴퓨터가 필요해 당장은 안전하다고 초기 평가했다</li>
+<li>③ 이 연구는 이미 출시된 모델이 아니라 사람이 단독으로 한 것이다</li>
+<li>④ 앱 개발자는 암호 방식을 바꿀 수 없으므로 신경 쓸 필요가 없다</li>
+</ul>
+<p><strong>Q3.</strong> 당신은 Codex를 자주 쓰면서 ChatGPT Plus도 쓰는 앱 개발자다. 12월부터 두 서비스가 사용량을 합친다고 한다. 가장 현실적인 대응은?</p>
+<ul>
+<li>① 총량이 공개되지 않았으니 아무것도 확인하지 않고 그대로 쓴다</li>
+<li>② 구독을 바로 모두 해지한다</li>
+<li>③ 12월 중 코딩 작업과 일반 대화의 사용량이 얼마나 빨리 닳는지 지켜보고, 모자라면 작업 시간대나 도구를 조정한다</li>
+<li>④ 합산은 API 요금에만 적용되니 구독 사용량은 걱정하지 않는다</li>
+</ul>
+<details>
+<summary>정답과 해설 보기</summary>
+
+<ul>
+<li><strong>Q1 정답: ②</strong> OpenShell은 에이전트를 샌드박스에 넣고 사용자가 정한 보안 규칙으로 접근 범위를 제한하는 런타임이다. 압축, 모델 선택, 코드 리뷰와는 관계없다. (주요 소식 1)</li>
+<li><strong>Q2 정답: ②</strong> 이번 결과는 이론적 알고리즘이고, 외부 검토 그룹은 현재 표준을 깨려면 훨씬 큰 양자컴퓨터가 필요하다고 초기 평가했다. 깨졌다는 말은 사실이 아니고, 암호를 쉽게 바꿀 수 있게 설계하는 것은 오히려 개발자에게 도움이 된다. (주요 소식 3)</li>
+<li><strong>Q3 정답: ③</strong> 합산 총량은 공개되지 않았으므로 직접 써 보며 소모 속도를 확인하는 게 현실적이다. 무대응이나 즉시 해지는 근거가 없고, 합산은 구독(Plus, Pro, Business) 사용량 이야기이지 API 요금 이야기가 아니다. (주요 소식 2)</li>
+</ul>
+</details>
+</div>
+<nav class="series panel" aria-label="뉴스룸 작업 기록"><b>뉴스룸 작업 기록</b><ol><li><a href="../../posts/2026-11-25-Claude-Code-%EC%86%8C%EC%8B%9D/">Claude Code 소식 2026-11-25</a></li><li><a href="../../posts/2026-11-25-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-11-25</a></li><li><a href="../../posts/2026-12-02-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-12-02</a></li><li><a href="../../posts/2026-12-03-Claude-Code-%EC%86%8C%EC%8B%9D/">Claude Code 소식 2026-12-03</a></li><li aria-current="true">AI 소식 2026-12-03</li><li><a href="../../posts/2026-12-05-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-12-05</a></li><li><a href="../../posts/2026-12-06-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-12-06</a></li><li><a href="../../posts/2026-12-07-Claude-Code-%EC%86%8C%EC%8B%9D/">Claude Code 소식 2026-12-07</a></li><li><a href="../../posts/AI-%ED%9D%90%EB%A6%84-%ED%95%9C%EB%88%88%EC%97%90/">AI 흐름 한눈에</a></li><li><a href="../../posts/2026-12-07-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-12-07</a></li></ol></nav>
+<nav class="pager" aria-label="이전 글과 다음 글"><a class="panel pager-prev" href="../../posts/2026-12-03-Claude-Code-%EC%86%8C%EC%8B%9D/"><span>이전 글</span>Claude Code 소식 2026-12-03</a><a class="panel pager-next" href="../../posts/2026-12-05-AI-%EC%86%8C%EC%8B%9D/"><span>다음 글</span>AI 소식 2026-12-05</a></nav>
+</article>
+<aside class="toc toc-side"><p class="toc-title">목차</p><ul><li class="toc-h2"><a href="#오늘의-한-줄">오늘의 한 줄</a></li><li class="toc-h2"><a href="#주요-소식">주요 소식</a></li><li class="toc-h3"><a href="#1.-nvidia-에이전트를-가둬서-돌리는-openshell-공개">1. Nvidia, 에이전트를 가둬서 돌리는 OpenShell 공개</a></li><li class="toc-h3"><a href="#2.-chatgpt와-codex가-12월부터-사용량-한-통을-같이-씀">2. ChatGPT와 Codex가 12월부터 사용량 한 통을 같이 씀</a></li><li class="toc-h3"><a href="#3.-anthropic-비공개-claude가-찾은-양자-알고리즘-연구-공개-현재-암호는-안전하다는-평가">3. Anthropic, 비공개 Claude가 찾은 양자 알고리즘 연구 공개 (현재 암호는 안전하다는 평가)</a></li><li class="toc-h3"><a href="#4.-openai-행렬곱의-효율-한계는-정확히-2.25라는-증명을-주장">4. OpenAI, &quot;행렬곱의 효율 한계는 정확히 2.25&quot;라는 증명을 주장</a></li><li class="toc-h2"><a href="#짧은-소식">짧은 소식</a></li><li class="toc-h2"><a href="#오늘-나온-용어">오늘 나온 용어</a></li><li class="toc-h2"><a href="#오늘의-퀴즈">오늘의 퀴즈</a></li></ul></aside>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap">Claude Code 작업 기록을 maxpolio로 정리해 만든 블로그 · 픽셀 글꼴 <a href="https://galmuri.quiple.dev/">Galmuri</a></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script src="../../assets/site.js"></script>
+</body>
+</html>
