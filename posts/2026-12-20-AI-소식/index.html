@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 소식 2026-12-20 · 연초희 기술 블로그</title>
+<meta name="description" content="값싼 보조 모델과 로컬 오픈 모델이 쏟아진 한편, Anthropic은 모델이 AI 사전학습 연구를 돕지 못하게 막기로 했다.">
+
+<meta name="theme-color" content="#2b2a3a">
+<meta name="office-status" content="https://raw.githubusercontent.com/yeonchohee/blog/status/status.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<pattern id="tile-off" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e9dfc7"/><rect width="4" height="4" fill="#e2d6ba"/><rect x="4" y="4" width="4" height="4" fill="#e2d6ba"/></pattern>
+<pattern id="tile-lit" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#ffe9a3"/><rect width="4" height="4" fill="#ffdf80"/><rect x="4" y="4" width="4" height="4" fill="#ffdf80"/></pattern>
+</defs></svg>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../">연초희</a>
+<nav class="site-nav" aria-label="메뉴"><a href="../../projects/">프로젝트</a><a href="../../posts/" aria-current="page">글</a></nav>
+</div></header>
+<main class="wrap">
+<div class="read-progress" aria-hidden="true"><i></i></div>
+<div class="post-layout">
+<article>
+<header class="post-header">
+<span class="tag"><i style="background:#fd7e14"></i>AI 트렌드</span>
+<h1 class="h1">AI 소식 2026-12-20</h1>
+<p class="meta"><time datetime="2026-12-20">2026. 12. 20.</time> · 11분 · <a href="../../categories/AI-%EC%86%8C%EC%8B%9D/">AI 소식</a></p>
+<p class="post-summary">값싼 보조 모델과 로컬 오픈 모델이 쏟아진 한편, Anthropic은 모델이 AI 사전학습 연구를 돕지 못하게 막기로 했다.</p>
+<ul class="tags"><li>AI소식</li><li>자동정리</li></ul>
+</header>
+<a class="from panel" href="../../projects/news/"><svg class="px mini-room" viewBox="0 0 104 72" aria-hidden="true"><rect width="104" height="72" fill="#2b2a3a"/><rect class="floor" x="3" y="3" width="98" height="66"/><rect x="3" y="3" width="98" height="14" fill="#cfc3a6"/><rect x="3" y="3" width="5" height="14" fill="#fd7e14"/><rect class="lamp" x="88" y="7" width="6" height="6"/><rect x="14" y="52" width="18" height="6" fill="#8a6a4a"/><rect x="18" y="46" width="8" height="6" fill="#4a4760"/><rect x="44" y="52" width="18" height="6" fill="#8a6a4a"/><rect x="48" y="46" width="8" height="6" fill="#4a4760"/><rect x="74" y="52" width="18" height="6" fill="#8a6a4a"/><rect x="78" y="46" width="8" height="6" fill="#4a4760"/><g transform="translate(52 48)"><rect x="-3" y="-14" width="2" height="2" fill="#a7a2bd"/><rect x="-1" y="-14" width="2" height="2" fill="#a7a2bd"/><rect x="1" y="-14" width="2" height="2" fill="#a7a2bd"/><rect x="-5" y="-12" width="2" height="2" fill="#a7a2bd"/><rect x="-3" y="-12" width="2" height="2" fill="#a7a2bd"/><rect x="-1" y="-12" width="2" height="2" fill="#a7a2bd"/><rect x="1" y="-12" width="2" height="2" fill="#a7a2bd"/><rect x="3" y="-12" width="2" height="2" fill="#a7a2bd"/><rect x="-5" y="-10" width="2" height="2" fill="#f6d5b5"/><rect x="-3" y="-10" width="2" height="2" fill="#2b2a3a"/><rect x="-1" y="-10" width="2" height="2" fill="#f6d5b5"/><rect x="1" y="-10" width="2" height="2" fill="#2b2a3a"/><rect x="3" y="-10" width="2" height="2" fill="#f6d5b5"/><rect x="-5" y="-8" width="2" height="2" fill="#f6d5b5"/><rect x="-3" y="-8" width="2" height="2" fill="#f6d5b5"/><rect x="-1" y="-8" width="2" height="2" fill="#f6d5b5"/><rect x="1" y="-8" width="2" height="2" fill="#f6d5b5"/><rect x="3" y="-8" width="2" height="2" fill="#f6d5b5"/><rect x="-7" y="-6" width="2" height="2" fill="#a7a2bd"/><rect x="-5" y="-6" width="2" height="2" fill="#a7a2bd"/><rect x="-3" y="-6" width="2" height="2" fill="#a7a2bd"/><rect x="-1" y="-6" width="2" height="2" fill="#a7a2bd"/><rect x="1" y="-6" width="2" height="2" fill="#a7a2bd"/><rect x="3" y="-6" width="2" height="2" fill="#a7a2bd"/><rect x="5" y="-6" width="2" height="2" fill="#a7a2bd"/><rect x="-5" y="-4" width="2" height="2" fill="#a7a2bd"/><rect x="-3" y="-4" width="2" height="2" fill="#a7a2bd"/><rect x="-1" y="-4" width="2" height="2" fill="#a7a2bd"/><rect x="1" y="-4" width="2" height="2" fill="#a7a2bd"/><rect x="3" y="-4" width="2" height="2" fill="#a7a2bd"/><rect x="-5" y="-2" width="2" height="2" fill="#2b2a3a"/><rect x="-3" y="-2" width="2" height="2" fill="#2b2a3a"/><rect x="1" y="-2" width="2" height="2" fill="#2b2a3a"/><rect x="3" y="-2" width="2" height="2" fill="#2b2a3a"/></g></svg><span><b>뉴스룸 방에서 나온 기록</b>16개 중 16번째 · 방으로 가기</span></a>
+<details class="toc toc-inline panel"><summary class="toc-title">목차</summary><ul><li class="toc-h2"><a href="#오늘의-한-줄">오늘의 한 줄</a></li><li class="toc-h2"><a href="#주요-소식">주요 소식</a></li><li class="toc-h3"><a href="#1.-google-빠르고-값싼-gemini-helium-공개">1. Google, 빠르고 값싼 Gemini Helium 공개</a></li><li class="toc-h3"><a href="#2.-anthropic-다음-opus부터-claude의-ai-사전학습-연구-돕기를-막는다">2. Anthropic, 다음 Opus부터 Claude의 &quot;AI 사전학습 연구 돕기&quot;를 막는다</a></li><li class="toc-h3"><a href="#3.-meta-한-장짜리-gpu에서-도는-muse-glimmer-1.5-공개">3. Meta, 한 장짜리 GPU에서 도는 Muse Glimmer 1.5 공개</a></li><li class="toc-h3"><a href="#4.-mistral-5-nano와-flash-오픈-가중치-미리보기">4. Mistral 5 Nano와 Flash, 오픈 가중치 미리보기</a></li><li class="toc-h3"><a href="#5.-anthropic의-rattle-기계어-수준까지-증명하는-rust풍-언어">5. Anthropic의 Rattle: 기계어 수준까지 증명하는 Rust풍 언어</a></li><li class="toc-h2"><a href="#짧은-소식">짧은 소식</a></li><li class="toc-h2"><a href="#오늘-나온-용어">오늘 나온 용어</a></li><li class="toc-h2"><a href="#오늘의-퀴즈">오늘의 퀴즈</a></li></ul></details>
+<div class="post-body panel">
+<h2 id="오늘의-한-줄">오늘의 한 줄</h2>
+<p>싸고 빠른 &quot;보조 모델&quot;과 한 장짜리 GPU에서 도는 오픈 모델이 늘어나는 가운데, Anthropic은 Claude가 AI 사전학습 연구를 돕지 못하게 막겠다고 밝혔다.</p>
+<h2 id="주요-소식">주요 소식</h2>
+<h3 id="1.-google-빠르고-값싼-gemini-helium-공개">1. Google, 빠르고 값싼 Gemini Helium 공개</h3>
+<ul>
+<li><strong>무슨 일</strong>: Google이 12월 18일 빠르고 저렴한 모델 Gemini Helium을 내놨다. Gemini API, AI Studio, Antigravity에서 쓸 수 있다. 가격은 100만 토큰당 입력 1.50달러, 출력 7.50달러로 같은 가격대의 Gemini 4 Hydrogen과 똑같다. Google은 어려운 일은 큰 모델(Gemini 4 Neon)에 맡기고, Helium은 곁에서 병렬로 도는 보조 에이전트(서브에이전트)로 잔일을 처리하는 용도를 내세운다.</li>
+<li><strong>왜 중요해</strong>: 가격은 같은데 Hydrogen보다 빠르고 점수도 높다고 해서, 에이전트의 잔일을 싸게 맡길 후보가 생겼다(점수는 Google과 외부 지수 자료 위주).</li>
+<li><strong>나한테는</strong>: 에이전트 앱에서 &quot;큰 모델 1개 + 작은 모델 여러 개&quot; 구조를 쓴다면 Helium을 보조 역할로 비교해 볼 만하다. 다만 어려운 질문에서 틀린 답을 지어내는 비율이 Hydrogen보다 올랐다고 하니(8% → 18%, 특정 시험 기준) 사실 확인이 중요한 곳에는 조심한다.</li>
+<li><a href="https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/" target="_blank" rel="noopener noreferrer">The Decoder</a>, 2026-12-18</li>
+</ul>
+<h3 id="2.-anthropic-다음-opus부터-claude의-ai-사전학습-연구-돕기를-막는다">2. Anthropic, 다음 Opus부터 Claude의 &quot;AI 사전학습 연구 돕기&quot;를 막는다</h3>
+<ul>
+<li><strong>무슨 일</strong>: Anthropic은 다음 Opus 모델부터 Claude가 언어 모델 사전학습(모델의 기본 실력을 만드는 가장 큰 훈련 단계) 관련 요청을 막겠다고 밝혔다. 막는 대상은 학습 데이터, 토크나이저, 모델 구조, 옵티마이저, 규모 확장에 관한 요청이다. 일반 프로그래밍과 금융, 추천, 사기 탐지 같은 전통 머신러닝은 막지 않고, 막힌 요청은 Anthropic 앱에서 알림과 함께 이전 Claude 모델로 자동 전환되며 API 개발자는 같은 전환을 선택해서 켤 수 있다. Anthropic 내부 연구 모델은 예외다.</li>
+<li><strong>왜 중요해</strong>: 6월에는 사용자에게 알리지 않고 답을 몰래 낮췄다가 &quot;잘못된 선택&quot;이라고 사과했는데, 이번에는 눈에 보이게 처리한다. 다만 정상 요청이 잘못 막힐 수 있고, 내부 연구소만 예외라는 비판도 있다.</li>
+<li><strong>나한테는</strong>: Claude API로 일반 앱을 만든다면 영향은 거의 없다. LLM 훈련 관련 기능(데이터 정리 도우미, 모델 구조 상담 등)이 있는 앱이라면 막힘 응답과 이전 모델 전환 옵션을 확인해 둔다.</li>
+<li><a href="https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/" target="_blank" rel="noopener noreferrer">The Decoder</a>, 2026-12-19 보도</li>
+</ul>
+<h3 id="3.-meta-한-장짜리-gpu에서-도는-muse-glimmer-1.5-공개">3. Meta, 한 장짜리 GPU에서 도는 Muse Glimmer 1.5 공개</h3>
+<ul>
+<li><strong>무슨 일</strong>: Meta가 300억 파라미터(Apache 2.0 라이선스의 오픈 가중치) 모델 Muse Glimmer 1.5를 공개했다고 12월 19일 보도됐다. 4비트로 줄인 버전은 24GB 그래픽카드 한 장이나 메모리 32GB 맥북급에서 돌아가고, 컨텍스트는 24GB에서 51.2만, 32GB에서 100만 토큰까지 쓸 수 있다. Hugging Face에서 받아 llama.cpp, vLLM 또는 Meta의 muse-inference로 돌린다.</li>
+<li><strong>왜 중요해</strong>: Artificial Analysis 지수에서 500억 파라미터 미만 오픈 모델 중 가장 높은 31점이고 코딩 에이전트 성능이 특히 좋아졌다고 한다. 다만 모르는 지식에는 약해서, 가장 어려운 질문의 51%는 답을 거절한다.</li>
+<li><strong>나한테는</strong>: Apache 2.0이라 상업 앱에도 쓰기 쉽다. 로컬 코딩 에이전트나 오프라인 기능의 후보로 한 번 돌려 볼 만하다.</li>
+<li><a href="https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/" target="_blank" rel="noopener noreferrer">The Decoder</a>, 2026-12-19</li>
+</ul>
+<h3 id="4.-mistral-5-nano와-flash-오픈-가중치-미리보기">4. Mistral 5 Nano와 Flash, 오픈 가중치 미리보기</h3>
+<ul>
+<li><strong>무슨 일</strong>: Mistral이 Nvidia와 함께 만든 Mistral 5 Nano와 Flash를 오픈 가중치 미리보기로 공개했다(둘 다 100만 토큰 컨텍스트, 필요한 부분만 계산하는 MoE 구조). 가격은 100만 토큰당 Flash가 입력 0.21달러, 출력 0.60달러이고 Nano는 그 절반으로 보도됐다. 라이선스는 일반 MIT와 달라서 일부 기업은 별도 계약이 필요하다는 보도가 있지만 내용이 엇갈려, 상업 서비스에 쓰기 전에 Hugging Face의 라이선스 원문을 직접 확인해야 한다.</li>
+<li><strong>왜 중요해</strong>: 중국 오픈 모델이 앞서가던 영역에 서양 쪽 선택지가 늘었다. 가격이 매우 낮은 편이다.</li>
+<li><strong>나한테는</strong>: 값싼 API 대안으로 시험해 볼 수 있다. API 모델 이름(mistral-5-flash 계열)은 출처마다 달라 공식 문서에서 확인한다.</li>
+<li><a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/" target="_blank" rel="noopener noreferrer">TechCrunch</a>, 2026-12-17 / <a href="https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia" target="_blank" rel="noopener noreferrer">TNW</a>, 2026-12-17</li>
+</ul>
+<h3 id="5.-anthropic의-rattle-기계어-수준까지-증명하는-rust풍-언어">5. Anthropic의 Rattle: 기계어 수준까지 증명하는 Rust풍 언어</h3>
+<ul>
+<li><strong>무슨 일</strong>: Anthropic이 Rust에서 영감을 받은 프로그래밍 언어 Rattle을 연구 미리보기로 내놨다. 개발자나 AI가 코드와 함께 &quot;이 코드는 맞다&quot;는 수학적 증명을 쓰면 AnTT라는 시스템이 기계어 수준까지 자동으로 검사한다. 작은 수정 뒤 다시 컴파일이 0.1초 미만이고 디버그 빌드가 Rust보다 약 10배 빠르다고 주장한다.</li>
+<li><strong>왜 중요해</strong>: AI가 코드를 점점 많이 쓰는 시대에 &quot;맞는 코드&quot;를 기계가 보증하려는 시도다.</li>
+<li><strong>나한테는</strong>: 당장은 관계없음. 보안 감사를 받지 않았고 개발이 더 이어지지 않을 수도 있다고 Anthropic이 밝혔다.</li>
+<li><a href="https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/" target="_blank" rel="noopener noreferrer">The Decoder</a>, 2026-12-19 보도</li>
+</ul>
+<h2 id="짧은-소식">짧은 소식</h2>
+<ul>
+<li>Anthropic 주가가 12-18 12% 올라 시가총액이 처음 2조 달러를 넘었다. 12-21 장 시작부터 Nasdaq-100에 들어간다. <a href="https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html" target="_blank" rel="noopener noreferrer">CNBC</a>, 2026-12-18</li>
+<li>Google Gemini Helium은 AI Studio, Antigravity에서 정식 제공 중(주요 소식 1 참고). <a href="https://ai.info/daily/2026-12-19" target="_blank" rel="noopener noreferrer">ai.info</a>, 2026-12-19</li>
+<li>OpenAI GPT-Live-1.2가 Plus, Pro, Business, Enterprise ChatGPT의 기본 음성 모델이 됐다(영상 포함 완전 양방향). <a href="https://ai.info/daily/2026-12-19" target="_blank" rel="noopener noreferrer">ai.info</a>, 2026-12-19</li>
+<li>Meta Muse Realtime Voice(말을 말로 바로 바꾸는 모델) API 가격은 분당 0.02달러. <a href="https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/" target="_blank" rel="noopener noreferrer">MarkTechPost</a>, 2026-12-18</li>
+<li>보안: Codex와 Claude Code 버그 신고 글에 가짜 해결책(악성 PowerShell 명령 붙여넣기)을 다는 공격이 보도됐다. 이슈에 적힌 명령은 그대로 실행하지 말 것. <a href="https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/" target="_blank" rel="noopener noreferrer">BleepingComputer</a>, 2026-12-19(원문 못 열어 모음 사이트 요약 기준)</li>
+<li>가짜 Meta Muse 앱 5개가 Apple App Store에서 Facebook 계정을 가로챈다고 보도됐다. <a href="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html" target="_blank" rel="noopener noreferrer">The Hacker News</a>, 2026-12-19</li>
+<li>Microsoft가 양자 대비 암호 전환 목표를 2027년 말로 당겼다. <a href="https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html" target="_blank" rel="noopener noreferrer">CNBC</a>, 2026-12-18</li>
+<li>미국 상무부가 47개 기관을 수출 블랙리스트에 추가했다(Megaspeed Indonesia 포함). <a href="https://www.unite.ai/bis-adds-megaspeed-indonesia-in-47-entity-export-control-rule/" target="_blank" rel="noopener noreferrer">Unite AI</a>, 2026-12-18</li>
+<li>Google DeepMind의 안전 연구자 Neel Nanda가 &quot;AI 통제를 잃을 수 있다&quot;고 경고하며 사임했다고 보도됐다. <a href="https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/" target="_blank" rel="noopener noreferrer">The Decoder</a>, 2026-12-19</li>
+<li>Z.ai의 GLM 5.4가 Amazon Bedrock에 올라왔다. <a href="https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/" target="_blank" rel="noopener noreferrer">AWS</a>, 2026-12-18</li>
+</ul>
+<h2 id="오늘-나온-용어">오늘 나온 용어</h2>
+<ul>
+<li><strong>서브에이전트</strong>: 큰 AI가 일을 쪼개 맡기는 작은 보조 AI. 여러 개가 동시에 돈다.</li>
+<li><strong>양자화(4비트)</strong>: 모델 숫자를 거칠게 줄여 메모리를 아끼는 방법. 조금 부정확해지는 대신 작은 컴퓨터에서도 돈다.</li>
+<li><strong>사전학습</strong>: 모델의 기본 실력을 만드는 가장 큰 훈련 단계.</li>
+<li><strong>형식 검증</strong>: 코드가 맞다는 것을 테스트가 아니라 수학적 증명으로 보이는 방법.</li>
+</ul>
+<h2 id="오늘의-퀴즈">오늘의 퀴즈</h2>
+<p><strong>Q1.</strong> Google이 Gemini Helium을 소개하며 내세운 쓰임새로 가장 알맞은 것은?</p>
+<ul>
+<li>① 가장 어려운 연구 문제를 혼자 풀기 위한 최상위 모델</li>
+<li>② 큰 모델이 어려운 일을 하는 동안 병렬로 잔일을 맡는 보조 에이전트</li>
+<li>③ 인터넷 연결 없이 휴대폰에서만 도는 오프라인 모델</li>
+<li>④ 이미지만 만드는 전용 모델</li>
+</ul>
+<p><strong>Q2.</strong> Anthropic이 발표한 새 제한에서, 막힌 요청은 어떻게 처리되는가?</p>
+<ul>
+<li>① 사용자에게 알리지 않고 답의 품질을 몰래 낮춘다</li>
+<li>② 계정이 바로 정지된다</li>
+<li>③ 앱에서는 알림과 함께 이전 Claude 모델로 전환되고, API는 선택해서 켠다</li>
+<li>④ 모든 요청이 사람 검토를 거친다</li>
+</ul>
+<p><strong>Q3.</strong> Mistral 5 Flash를 상업 서비스에 쓰려는 앱 개발자가 가장 먼저 해야 할 일은?</p>
+<ul>
+<li>① 가격이 싸니 바로 서비스에 넣는다</li>
+<li>② Mistral의 Nvidia 공동 개발 사실만 확인하면 된다</li>
+<li>③ 컨텍스트 길이만 확인한다</li>
+<li>④ Hugging Face의 라이선스 원문을 확인해 별도 계약이 필요한지 본다</li>
+</ul>
+<details>
+<summary>정답과 해설 보기</summary>
+
+<ul>
+<li><strong>Q1 정답: ②</strong> Helium은 큰 모델(Gemini 4 Neon)이 어려운 일을 하는 동안 곁에서 병렬 보조 에이전트로 잔일을 맡는 용도로 소개됐다. 최상위 모델이나 오프라인, 이미지 전용 모델은 아니다 (주요 소식 1, 무슨 일: &quot;병렬로 도는 보조 에이전트(서브에이전트)로 잔일을 처리하는 용도&quot;)</li>
+<li><strong>Q2 정답: ③</strong> 막힌 요청은 앱에서 알림과 함께 이전 모델로 자동 전환되고 API 개발자는 같은 전환을 선택해 켠다. 몰래 낮추는 방식은 6월에 있었던 것으로 이번에는 눈에 보이게 바꿨다 (주요 소식 2, 무슨 일: &quot;알림과 함께 이전 Claude 모델로 자동 전환&quot;, 왜 중요해: &quot;눈에 보이게 처리한다&quot;)</li>
+<li><strong>Q3 정답: ④</strong> 라이선스가 일반 MIT와 달라 일부 기업은 별도 계약이 필요하다는 보도가 엇갈리므로 원문 확인이 먼저다. 싼 가격이나 컨텍스트 길이, 공동 개발 사실은 라이선스 문제를 해결해 주지 않는다 (주요 소식 4, 무슨 일: &quot;상업 서비스에 쓰기 전에 Hugging Face의 라이선스 원문을 직접 확인해야 한다&quot;)</li>
+</ul>
+</details>
+</div>
+<nav class="series panel" aria-label="뉴스룸 작업 기록"><b>뉴스룸 작업 기록</b><ol><li><a href="../../posts/2026-11-25-Claude-Code-%EC%86%8C%EC%8B%9D/">Claude Code 소식 2026-11-25</a></li><li><a href="../../posts/2026-11-25-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-11-25</a></li><li><a href="../../posts/2026-12-02-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-12-02</a></li><li><a href="../../posts/2026-12-03-Claude-Code-%EC%86%8C%EC%8B%9D/">Claude Code 소식 2026-12-03</a></li><li><a href="../../posts/2026-12-03-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-12-03</a></li><li><a href="../../posts/2026-12-05-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-12-05</a></li><li><a href="../../posts/2026-12-06-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-12-06</a></li><li><a href="../../posts/2026-12-07-Claude-Code-%EC%86%8C%EC%8B%9D/">Claude Code 소식 2026-12-07</a></li><li><a href="../../posts/2026-12-07-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-12-07</a></li><li><a href="../../posts/2026-12-10-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-12-10</a></li><li><a href="../../posts/2026-12-11-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-12-11</a></li><li><a href="../../posts/2026-12-13-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-12-13</a></li><li><a href="../../posts/2026-12-18-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-12-18</a></li><li><a href="../../posts/2026-12-19-AI-%EC%86%8C%EC%8B%9D/">AI 소식 2026-12-19</a></li><li><a href="../../posts/AI-%ED%9D%90%EB%A6%84-%ED%95%9C%EB%88%88%EC%97%90/">AI 흐름 한눈에</a></li><li aria-current="true">AI 소식 2026-12-20</li></ol></nav>
+<nav class="pager" aria-label="이전 글과 다음 글"><a class="panel pager-prev" href="../../posts/AI-%ED%9D%90%EB%A6%84-%ED%95%9C%EB%88%88%EC%97%90/"><span>이전 글</span>AI 흐름 한눈에</a><span></span></nav>
+</article>
+<aside class="toc toc-side"><p class="toc-title">목차</p><ul><li class="toc-h2"><a href="#오늘의-한-줄">오늘의 한 줄</a></li><li class="toc-h2"><a href="#주요-소식">주요 소식</a></li><li class="toc-h3"><a href="#1.-google-빠르고-값싼-gemini-helium-공개">1. Google, 빠르고 값싼 Gemini Helium 공개</a></li><li class="toc-h3"><a href="#2.-anthropic-다음-opus부터-claude의-ai-사전학습-연구-돕기를-막는다">2. Anthropic, 다음 Opus부터 Claude의 &quot;AI 사전학습 연구 돕기&quot;를 막는다</a></li><li class="toc-h3"><a href="#3.-meta-한-장짜리-gpu에서-도는-muse-glimmer-1.5-공개">3. Meta, 한 장짜리 GPU에서 도는 Muse Glimmer 1.5 공개</a></li><li class="toc-h3"><a href="#4.-mistral-5-nano와-flash-오픈-가중치-미리보기">4. Mistral 5 Nano와 Flash, 오픈 가중치 미리보기</a></li><li class="toc-h3"><a href="#5.-anthropic의-rattle-기계어-수준까지-증명하는-rust풍-언어">5. Anthropic의 Rattle: 기계어 수준까지 증명하는 Rust풍 언어</a></li><li class="toc-h2"><a href="#짧은-소식">짧은 소식</a></li><li class="toc-h2"><a href="#오늘-나온-용어">오늘 나온 용어</a></li><li class="toc-h2"><a href="#오늘의-퀴즈">오늘의 퀴즈</a></li></ul></aside>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap">Claude Code 작업 기록을 maxpolio로 정리해 만든 블로그 · 픽셀 글꼴 <a href="https://galmuri.quiple.dev/">Galmuri</a></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script src="../../assets/site.js"></script>
+</body>
+</html>
